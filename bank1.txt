@@ -1,0 +1,4 @@
+Andrew,Wiles,68,203000
+Norm,Macdonald,61,459000
+Samuel,Hui,73,538000
+Andrea,Pirlo,42,8700000
